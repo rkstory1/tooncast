@@ -1,0 +1,4 @@
+# spoken words = how the caption writes them (srt.py). Longest phrases win.
+nine hundred million dollars = $900 million
+two in the morning = 2 in the morning
+four minutes = 4 minutes
