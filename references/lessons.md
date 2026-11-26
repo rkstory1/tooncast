@@ -8,10 +8,14 @@
   real hits that remain should only be things meant to flash (a stamp, an impact, a shake).
 - **A subject drawn too small.** If the slip, the drawer or the button is what the voice is talking about, it
   fills about a third of the frame. Wide shots are for showing where we are, for a second or two.
+- **Fast camera moves need blur.** A whip pan or a quick tilt moves far more than half a window per frame: put the
+  moving layers in `<Plane blur={...}>` with the blur tied to the speed, and it reads as motion, not flicker.
 - **A character hidden by a prop.** A laptop seen from the front covered the whole thief. Check where heads are.
 - **Empty first second.** The main picture of a shot must be there on its first frame; only extras wait for a word.
 
 ## Text
+- SVG text drops leading spaces: indented code on screen needs `style={{ whiteSpace: 'pre' }}` on the `<text>`.
+- A label placed over a headline (a result banner over the page title) reads as a mess: give each its own band.
 - **Text off the frame or over a face** was the most common fault on the first contact sheets: badges past the
   edge, a stamp over a line of text, a label under a headline. Put every label in `Fit` with a width, keep HUD
   text out of the corners the camera cuts, and read every sheet at full size.

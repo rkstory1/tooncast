@@ -101,7 +101,7 @@ demo() {
   D=$(new "${1:-000-demo}" | tail -1)
   cd "$D"
   ./py script2tts.py && ./py est-timeline.py && ./py checkcues.py
-  cd remotion && node stills.mjs Video 0.5 out/demo 0.6 2.5 4 5.2 6.4 8 9.2 10.5 12 13.5 15.2 16.6 18 19.2 20.5 22 23.5 25 26.4 27.6 28.8 30 32 35 >/dev/null
+  cd remotion && node stills.mjs Video 0.5 out/demo $(seq 0.5 1 35.5) >/dev/null
   cd .. && bash sheet.sh remotion/out/demo
   echo "demo ready: $D (contact sheet in remotion/out/demo/sheet-01.jpg)"
 }

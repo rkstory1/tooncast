@@ -1,11 +1,20 @@
 {
  "slug": "000-demo",
  "title": "The Coffee Machine Heist",
- "voice": { "provider": "elevenlabs", "voice_id": "", "model": "eleven_v3" },
+ "voice": {
+  "provider": "elevenlabs",
+  "voice_id": "",
+  "model": "eleven_v3"
+ },
  "wpm": 185,
- "gap": 0.22,
- "tail": 9,
- "breaths": { "1": 0.5, "2": 0.5, "3": 0.5 },
+ "gap": 0.2,
+ "tail": 3.2,
+ "breaths": {
+  "1": 0.45,
+  "2": 0.45,
+  "3": 0.4,
+  "4": 0.5
+ },
  "music": [],
  "sfx": []
 }

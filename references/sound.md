@@ -29,4 +29,5 @@ description if the licence asks.
 it; `peak` is the effect's level in dBFS before the master; `len` trims a long one. Run sfx.py after mix.py.
 A starter set that covers most cartoons: pop, whoosh, swish, click, typing, notify, coins, stamp, boom, alarm,
 success, slam. Typical levels: pops -14 to -18, whooshes -12 to -16, a stamp -8, typing -20.
+`references/demo-sound.json` is the demo film's full list (63 effects in 39 seconds) as a worked example.
 Place them with the picture: a pop when a label appears, a whoosh about 0.3 s before a cut, coins while they fly.

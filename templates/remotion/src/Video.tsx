@@ -3,16 +3,17 @@
 import React from 'react';
 import { AbsoluteFill, Audio, Sequence, getRemotionEnvironment, staticFile } from 'remotion';
 import TL from './timeline.json';
-import { END, Shot, cue, pe, ps } from './kit';
-import { Bank, Vault, Lair, Click, Escape, Moral, End } from './shots';
+import { END, Shot, cue, ps } from './kit';
+import { Night, Floors, Guard, Vault, Whip, Thief } from './shots1';
+import { Inbox, Dana, Click, Passwords, Doors, Empty, Truth } from './shots2';
 
 const F = (s: number) => Math.round(s * 30);
 export const LIST: [Shot, number][] = [
-  [Bank, 0], [Vault, cue(1, 'one') - 0.15],
-  [Lair, ps(2) - 0.1],
-  [Click, ps(3) - 0.1],
-  [Escape, ps(4) - 0.1], [Moral, cue(4, 'this') - 0.2],
-  [End, pe(4) + 0.5],
+  [Night, 0], [Floors, cue(1, 'forty') - 0.12], [Guard, cue(1, 'one') - 0.12], [Vault, cue(1, 'and') - 0.1],
+  [Whip, ps(2) - 0.15], [Thief, cue(2, 'thief') - 0.3],
+  [Inbox, ps(3) - 0.08], [Dana, cue(3, 'dana') - 0.15], [Click, cue(3, 'she') - 0.3],
+  [Passwords, ps(4) - 0.12], [Doors, cue(4, 'then') - 0.1], [Empty, cue(4, 'four') - 0.15],
+  [Truth, ps(5) - 0.15],
 ];
 export const Video: React.FC = () => (
   <AbsoluteFill style={{ background: '#0C0C12' }}>

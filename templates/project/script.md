@@ -1,24 +1,30 @@
 # The Coffee Machine Heist (the tooncast demo)
 
-A made-up 30 second story that shows the style. Replace it with your own script: one `### NN Title` heading and one
-fenced block per part, a direction tag first, numbers written the way they are said, no questions, short sentences.
+A made-up 30 second story, written for the pictures: every sentence is a shot. Replace it with your own script: one
+`### NN Title` heading and one fenced block per part, a direction tag first, numbers written the way they are said,
+no questions, short sentences.
 
 ### 01 The bank
 ```
-[energetic] It is two in the morning at Pixel Bank. One sleepy guard. One steel vault. And nine hundred million dollars in digital coins.
+[energetic] Two in the morning. Pixel Bank. Forty floors of glass, one sleepy guard, and nine hundred million dollars behind a steel door.
 ```
 
 ### 02 The thief
 ```
-[serious] Across town, a thief opens a laptop. He does not need a drill. He needs one tired employee and one bad link.
+[serious] Across the city, a thief cracks his knuckles. No drill. No dynamite. Just one email.
 ```
 
 ### 03 The click
 ```
-[energetic] The email says the coffee machine needs an urgent update. Dana has not had her coffee yet. She clicks.
+[energetic] Subject line: free coffee for a year. Dana from accounting has been awake for nineteen hours. She clicks.
 ```
 
-### 04 The escape
+### 04 The doors
 ```
-[serious] Four minutes later, the drawer is empty, and the alarm is only waking up. This story is made up. The trick is real.
+[serious] One password. Two passwords. Then every door in the building swings open. Four minutes later, the vault is empty.
+```
+
+### 05 The truth
+```
+[warm] The story is made up. The trick is real. And every frame of this cartoon was drawn in code, with toon cast.
 ```

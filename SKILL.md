@@ -53,7 +53,7 @@ says `remotion/`. `./py` in a video folder is the skill's own Python (with the p
    On a Mac without Homebrew the script prints the official Homebrew command; it needs the user's password, so the
    user runs it in their own terminal. On Linux it prints the apt command. Windows: use WSL and the Linux path.
 3. Prove it works: `bash SKILL/scripts/setup.sh demo` builds the demo film (The Coffee Machine Heist, a made-up
-   30 second story, estimated timing, no voice needed) and renders a contact sheet. Show the user
+   35 second story in 13 shots, estimated timing, no voice needed) and renders a contact sheet. Show the user
    `remotion/out/demo/sheet-01.jpg` from the demo folder. This is also the best way to show what the style looks like.
 
 ## Step 1. Channel profile (first video on a channel)
@@ -119,8 +119,9 @@ follows). To hear the voice in the preview, copy voice/NN.mp3 into remotion/publ
 Read `references/shots.md` (how a shot is written) and `references/kit.md` (every component and its props).
 - The film is `remotion/src/Video.tsx`: one list of `[Shot, start in seconds]`. A shot runs until the next starts.
   Starts come from the voice: `ps(n)` (part n begins) or `cue(n, 'word')` (that word is spoken).
-- Each shot is one function in `remotion/src/shots.tsx` (split into act1.tsx, act2.tsx... for a long film). The
-  demo's seven shots are the worked example: replace them with the story's own.
+- Each shot is one function, in `remotion/src/shots1.tsx` and `shots2.tsx` (one file per act for a long film). The
+  demo's 13 shots are the worked example (a crane down, a tilt up a tower, a whip pan, a designed inbox, a
+  building cutaway, a code reveal): study them, then replace them with the story's own.
 - A new shot every 3 to 7 seconds, and something new inside every shot about every 2 seconds, on its word.
 - **Look gate:** build the hook first (the first 30 to 60 s), render stills, show them, ask "Is this the look?"
   Then build the rest.
@@ -197,8 +198,8 @@ picks the thumbnail and uploads it themselves. Set "not made for kids": cartoons
 | `scripts/srt.py`, `flicker.py`, `finish.sh` | captions; one-frame flash check; final files |
 | `templates/remotion/src/toon/` | the engine: `core.ts` (keyframes, easing, palette), `time.ts` (cue, ps, pe), `Figure.tsx` (the character rig and cast), `stage.tsx` (scene, camera planes, light, text), `props.tsx` |
 | `templates/remotion/src/kit.tsx` | text that always fits, money, machines, sets (office, hideout, night city), the end screen |
-| `templates/remotion/src/shots.tsx`, `Video.tsx`, `Thumb.tsx` | the demo film's shots, the shot list, the thumbnails: replace with the story's own |
+| `templates/remotion/src/shots1.tsx`, `shots2.tsx`, `Video.tsx`, `Thumb.tsx` | the demo film's 13 shots, the shot list, the thumbnails: replace with the story's own |
 | `templates/project/` | per-video files: script.md (demo), brief.md, project.json, numbers.txt, upload.md |
-| `references/` | research, script, shots, kit, sound, channel profile, lessons |
+| `references/` | research, script, shots, kit, sound (and `demo-sound.json`, the demo's music and 63 effects on cue words), channel profile, lessons |
 
 Read `references/lessons.md` before the first render: every mistake already made with this pipeline.

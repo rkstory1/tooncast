@@ -1,0 +1,386 @@
+{
+ "about": "The demo film's sound list, as a worked example for project.json. No audio ships with tooncast: put your own files in music/ and sfx/ with these names, or change the names.",
+ "music": [
+  {
+   "file": "music/your-sneaky-track.wav",
+   "from": 1
+  }
+ ],
+ "music_lufs": -27,
+ "sfx": [
+  {
+   "file": "sfx/click.mp3",
+   "at": "1:two",
+   "peak": -14
+  },
+  {
+   "file": "sfx/pop.mp3",
+   "at": "1:pixel",
+   "peak": -16
+  },
+  {
+   "file": "sfx/pop.mp3",
+   "at": "1:pixel",
+   "peak": -18,
+   "off": 0.2
+  },
+  {
+   "file": "sfx/whoosh.mp3",
+   "at": "1:forty",
+   "peak": -13,
+   "off": -0.25
+  },
+  {
+   "file": "sfx/swish.mp3",
+   "at": "1:one",
+   "peak": -15,
+   "off": -0.2
+  },
+  {
+   "file": "sfx/swish.mp3",
+   "at": "1:and",
+   "peak": -15,
+   "off": -0.2
+  },
+  {
+   "file": "sfx/coins-handful.mp3",
+   "at": "1:nine",
+   "peak": -15
+  },
+  {
+   "file": "sfx/coins.mp3",
+   "at": "1:hundred",
+   "peak": -17,
+   "off": 0.2
+  },
+  {
+   "file": "sfx/whoosh.mp3",
+   "at": "1:behind",
+   "peak": -14,
+   "off": 0.1
+  },
+  {
+   "file": "sfx/slam.mp3",
+   "at": "1:steel",
+   "peak": -9,
+   "off": 0.25
+  },
+  {
+   "file": "sfx/stamp.mp3",
+   "at": "1:door",
+   "peak": -8,
+   "off": 0.15
+  },
+  {
+   "file": "sfx/whoosh.mp3",
+   "at": "2:across",
+   "peak": -10,
+   "off": -0.2
+  },
+  {
+   "file": "sfx/swish.mp3",
+   "at": "2:thief",
+   "peak": -14,
+   "off": -0.3
+  },
+  {
+   "file": "sfx/click.mp3",
+   "at": "2:cracks",
+   "peak": -10
+  },
+  {
+   "file": "sfx/click.mp3",
+   "at": "2:cracks",
+   "peak": -12,
+   "off": 0.12
+  },
+  {
+   "file": "sfx/swish.mp3",
+   "at": "2:drill",
+   "peak": -15,
+   "off": -0.25
+  },
+  {
+   "file": "sfx/buzz.mp3",
+   "at": "2:drill",
+   "peak": -16,
+   "off": 0.12,
+   "len": 0.5
+  },
+  {
+   "file": "sfx/swish.mp3",
+   "at": "2:dynamite",
+   "peak": -15,
+   "off": -0.25
+  },
+  {
+   "file": "sfx/buzz.mp3",
+   "at": "2:dynamite",
+   "peak": -16,
+   "off": 0.12,
+   "len": 0.5
+  },
+  {
+   "file": "sfx/typing.mp3",
+   "at": "2:just",
+   "peak": -18,
+   "len": 0.7
+  },
+  {
+   "file": "sfx/click.mp3",
+   "at": "2:email",
+   "peak": -10,
+   "off": -0.03
+  },
+  {
+   "file": "sfx/whoosh.mp3",
+   "at": "2:email",
+   "peak": -10,
+   "off": 0.05
+  },
+  {
+   "file": "sfx/notify.mp3",
+   "at": "3:subject",
+   "peak": -12,
+   "off": 0.1
+  },
+  {
+   "file": "sfx/typing.mp3",
+   "at": "3:free",
+   "peak": -18,
+   "len": 0.9
+  },
+  {
+   "file": "sfx/swish.mp3",
+   "at": "3:dana",
+   "peak": -15,
+   "off": -0.2
+  },
+  {
+   "file": "sfx/pop.mp3",
+   "at": "3:awake",
+   "peak": -16,
+   "off": -0.1
+  },
+  {
+   "file": "sfx/buzz.mp3",
+   "at": "3:nineteen",
+   "peak": -18,
+   "off": 0.3,
+   "len": 0.4
+  },
+  {
+   "file": "sfx/swish.mp3",
+   "at": "3:she",
+   "peak": -14,
+   "off": -0.3
+  },
+  {
+   "file": "sfx/click.mp3",
+   "at": "3:clicks",
+   "peak": -6
+  },
+  {
+   "file": "sfx/boom.mp3",
+   "at": "3:clicks",
+   "peak": -10,
+   "off": 0.12
+  },
+  {
+   "file": "sfx/siren.mp3",
+   "at": "3:clicks",
+   "peak": -18,
+   "off": 0.25,
+   "len": 0.9
+  },
+  {
+   "file": "sfx/whoosh.mp3",
+   "at": "4:one",
+   "peak": -14,
+   "off": -0.25
+  },
+  {
+   "file": "sfx/typing.mp3",
+   "at": "4:one",
+   "peak": -18,
+   "len": 0.35
+  },
+  {
+   "file": "sfx/success.mp3",
+   "at": "4:password",
+   "peak": -15,
+   "off": 0.1
+  },
+  {
+   "file": "sfx/typing.mp3",
+   "at": "4:two",
+   "peak": -18,
+   "len": 0.35
+  },
+  {
+   "file": "sfx/success.mp3",
+   "at": "4:passwords",
+   "peak": -15,
+   "off": 0.15
+  },
+  {
+   "file": "sfx/whoosh.mp3",
+   "at": "4:then",
+   "peak": -13,
+   "off": -0.2
+  },
+  {
+   "file": "sfx/click.mp3",
+   "at": "4:every",
+   "peak": -15
+  },
+  {
+   "file": "sfx/click.mp3",
+   "at": "4:every",
+   "peak": -17,
+   "off": 0.14
+  },
+  {
+   "file": "sfx/click.mp3",
+   "at": "4:every",
+   "peak": -15,
+   "off": 0.28
+  },
+  {
+   "file": "sfx/click.mp3",
+   "at": "4:every",
+   "peak": -17,
+   "off": 0.42
+  },
+  {
+   "file": "sfx/click.mp3",
+   "at": "4:every",
+   "peak": -15,
+   "off": 0.56
+  },
+  {
+   "file": "sfx/click.mp3",
+   "at": "4:every",
+   "peak": -17,
+   "off": 0.7
+  },
+  {
+   "file": "sfx/click.mp3",
+   "at": "4:every",
+   "peak": -15,
+   "off": 0.84
+  },
+  {
+   "file": "sfx/click.mp3",
+   "at": "4:every",
+   "peak": -17,
+   "off": 0.98
+  },
+  {
+   "file": "sfx/click.mp3",
+   "at": "4:every",
+   "peak": -15,
+   "off": 1.12
+  },
+  {
+   "file": "sfx/click.mp3",
+   "at": "4:every",
+   "peak": -17,
+   "off": 1.26
+  },
+  {
+   "file": "sfx/slam.mp3",
+   "at": "4:open",
+   "peak": -10,
+   "off": 0.15
+  },
+  {
+   "file": "sfx/swish.mp3",
+   "at": "4:four",
+   "peak": -14,
+   "off": -0.25
+  },
+  {
+   "file": "sfx/coins.mp3",
+   "at": "4:four",
+   "peak": -14
+  },
+  {
+   "file": "sfx/coins-handful.mp3",
+   "at": "4:minutes",
+   "peak": -15,
+   "off": 0.2
+  },
+  {
+   "file": "sfx/coins.mp3",
+   "at": "4:later",
+   "peak": -15,
+   "off": 0.3
+  },
+  {
+   "file": "sfx/coins-handful.mp3",
+   "at": "4:vault",
+   "peak": -16
+  },
+  {
+   "file": "sfx/boom.mp3",
+   "at": "4:empty",
+   "peak": -8
+  },
+  {
+   "file": "sfx/siren.mp3",
+   "at": "4:empty",
+   "peak": -17,
+   "off": 0.25,
+   "len": 1.0
+  },
+  {
+   "file": "sfx/swish.mp3",
+   "at": "5:the",
+   "peak": -15,
+   "off": -0.25
+  },
+  {
+   "file": "sfx/pop.mp3",
+   "at": "5:story",
+   "peak": -15,
+   "off": -0.1
+  },
+  {
+   "file": "sfx/pop.mp3",
+   "at": "5:trick",
+   "peak": -13,
+   "off": -0.05
+  },
+  {
+   "file": "sfx/whoosh.mp3",
+   "at": "5:and",
+   "peak": -13,
+   "off": -0.1
+  },
+  {
+   "file": "sfx/typing.mp3",
+   "at": "5:every",
+   "peak": -19,
+   "off": 0.1,
+   "len": 1.6
+  },
+  {
+   "file": "sfx/pop.mp3",
+   "at": "5:code",
+   "peak": -15
+  },
+  {
+   "file": "sfx/success.mp3",
+   "at": "5:toon",
+   "peak": -12,
+   "off": -0.05
+  },
+  {
+   "file": "sfx/pop.mp3",
+   "at": "5:toon",
+   "peak": -15,
+   "off": 0.15
+  }
+ ]
+}

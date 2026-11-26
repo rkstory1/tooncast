@@ -4,6 +4,8 @@ A Claude Code skill that makes full cartoon story videos for YouTube: true stori
 business, told with characters that act, sets with depth and a moving camera, and every action timed to a fast
 news-style voice. From an idea to a finished 4K video, thumbnails and upload copy.
 
+![Twelve frames from the demo film, The Coffee Machine Heist](docs/demo.jpg)
+
 No image generator is needed. Every character, set and prop is vector art drawn and animated in code (Remotion),
 so it is sharp at 4K, easy to change, and different in every video.
 
@@ -27,7 +29,7 @@ or by hand:
 ```
 git clone https://github.com/rkstory1/tooncast.git ~/.claude/skills/tooncast
 bash ~/.claude/skills/tooncast/scripts/setup.sh install
-bash ~/.claude/skills/tooncast/scripts/setup.sh demo      # the demo film as stills: The Coffee Machine Heist
+bash ~/.claude/skills/tooncast/scripts/setup.sh demo      # the demo film as stills: The Coffee Machine Heist (13 shots)
 ```
 Then tell Claude: "Make a tooncast video about <your story>."
 

@@ -41,7 +41,7 @@ export const Thumb: React.FC<{ concept: 'a' | 'b' | 'c' }> = ({ concept }) => (
         <Figure look={CAST.engC} pose={{ turn: -0.3, wide: 1.4, browY: 10, open: 0.8, lhx: -70, lhy: -330, rhx: 70, rhy: -330, squash: 1.04 }} x={1500} y={1330} s={2.3} frame={8} hideLegs shadow={false} boil={false} />
         <Pile x={1500} y={300} n={0} />
         <Fit x={640} y={330} w={1100} size={220} fill="#fff" stroke={INK} sw={30}>SHE CLICKED</Fit>
-        <StampBig x={640} y={660} text="UPDATE NOW" color={C.green} size={130} rot={-5} w={900} />
+        <StampBig x={640} y={660} text="CLAIM MY COFFEE" color={C.green} size={130} rot={-5} w={900} />
       </Plane>
     </>}
   </Scene>
